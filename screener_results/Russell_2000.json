@@ -1,6 +1,6 @@
 {
   "index_name": "Russell 2000",
-  "analysis_time": "2026-11-28T03:52:41.384508",
+  "analysis_time": "2026-11-30T03:18:36.708735",
   "total_analyzed": 70,
   "top_results": [
     {
@@ -75,7 +75,7 @@
       "ticker": "WING",
       "name": "Wingstop Inc.",
       "price": 156.75,
-      "score": 60.7,
+      "score": 60.6,
       "grade": "C",
       "signal": "중립 관망",
       "weekly_pct": 3.44,
