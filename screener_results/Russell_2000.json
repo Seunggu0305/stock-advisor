@@ -1,6 +1,6 @@
 {
   "index_name": "Russell 2000",
-  "analysis_time": "2026-12-03T21:35:18.539809",
+  "analysis_time": "2026-12-04T11:10:18.320355",
   "total_analyzed": 70,
   "top_results": [
     {
@@ -31,10 +31,10 @@
       "trend": "하락장",
       "rsi": 40.7,
       "target_price": 17.1,
-      "target_pct": 14.5,
+      "target_pct": 14.6,
       "stop_loss": 14.35,
       "stop_loss_pct": -3.9,
-      "risk_reward_ratio": 3.74,
+      "risk_reward_ratio": 3.75,
       "rank": 2
     },
     {
@@ -48,16 +48,16 @@
       "trend": "보합",
       "rsi": 55.5,
       "target_price": 12.2,
-      "target_pct": 10.9,
+      "target_pct": 11.0,
       "stop_loss": 10.67,
       "stop_loss_pct": -3.0,
-      "risk_reward_ratio": 3.7,
+      "risk_reward_ratio": 3.71,
       "rank": 3
     },
     {
       "ticker": "MYRG",
       "name": "MYR Group, Inc.",
-      "price": 307.2650146484375,
+      "price": 307.2699890136719,
       "score": 61.6,
       "grade": "C",
       "signal": "중립 관망",

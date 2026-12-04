@@ -1,6 +1,6 @@
 {
   "index_name": "NASDAQ 100",
-  "analysis_time": "2026-12-03T21:18:46.410744",
+  "analysis_time": "2026-12-04T10:55:07.310963",
   "total_analyzed": 101,
   "top_results": [
     {
@@ -34,25 +34,8 @@
       "target_pct": 9.5,
       "stop_loss": 626.54,
       "stop_loss_pct": -0.2,
-      "risk_reward_ratio": 61.4,
+      "risk_reward_ratio": 61.41,
       "rank": 2
-    },
-    {
-      "ticker": "SNDK",
-      "name": "Sandisk Corporation",
-      "price": 101.12000274658203,
-      "score": 60.6,
-      "grade": "C",
-      "signal": "FVG 지지 구간 도달",
-      "weekly_pct": -0.02,
-      "trend": "하락장",
-      "rsi": 34.0,
-      "target_price": 199.29,
-      "target_pct": 97.1,
-      "stop_loss": 98.61,
-      "stop_loss_pct": -2.5,
-      "risk_reward_ratio": 39.07,
-      "rank": 3
     },
     {
       "ticker": "PLTR",
@@ -69,13 +52,30 @@
       "stop_loss": 176.31,
       "stop_loss_pct": -3.0,
       "risk_reward_ratio": 2.93,
+      "rank": 3
+    },
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "price": 101.12000274658203,
+      "score": 60.5,
+      "grade": "C",
+      "signal": "중립 관망",
+      "weekly_pct": 18.46,
+      "trend": "하락장",
+      "rsi": 44.7,
+      "target_price": 199.25,
+      "target_pct": 97.0,
+      "stop_loss": 85.43,
+      "stop_loss_pct": -15.5,
+      "risk_reward_ratio": 6.25,
       "rank": 4
     },
     {
       "ticker": "DXCM",
       "name": "DexCom, Inc.",
       "price": 71.54000091552734,
-      "score": 60.2,
+      "score": 60.3,
       "grade": "C",
       "signal": "극단적 과매도 (평균 회귀 기대)",
       "weekly_pct": -15.98,

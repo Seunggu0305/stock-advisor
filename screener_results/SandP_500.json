@@ -1,7 +1,7 @@
 {
   "index_name": "S&P 500",
-  "analysis_time": "2026-12-03T21:29:29.059505",
-  "total_analyzed": 503,
+  "analysis_time": "2026-12-04T11:04:36.560436",
+  "total_analyzed": 502,
   "top_results": [
     {
       "ticker": "WSM",
@@ -64,18 +64,18 @@
       "weekly_pct": 3.75,
       "trend": "상승장",
       "rsi": 57.2,
-      "target_price": 430.64,
+      "target_price": 430.71,
       "target_pct": 18.6,
       "stop_loss": 348.9,
       "stop_loss_pct": -3.9,
-      "risk_reward_ratio": 4.73,
+      "risk_reward_ratio": 4.74,
       "rank": 4
     },
     {
       "ticker": "LVS",
       "name": "Las Vegas Sands Corp.",
       "price": 35.59000015258789,
-      "score": 63.3,
+      "score": 63.4,
       "grade": "C",
       "signal": "중립 관망",
       "weekly_pct": -13.51,
