@@ -1,6 +1,6 @@
 {
   "index_name": "S&P 500",
-  "analysis_time": "2026-12-12T11:51:34.906532",
+  "analysis_time": "2026-12-14T09:55:35.575080",
   "total_analyzed": 503,
   "top_results": [
     {
@@ -24,7 +24,7 @@
       "ticker": "DELL",
       "name": "Dell Technologies Inc.",
       "price": 300.79998779296875,
-      "score": 63.9,
+      "score": 64.0,
       "grade": "C",
       "signal": "FVG 지지 구간 도달",
       "weekly_pct": -9.98,
@@ -41,7 +41,7 @@
       "ticker": "WFC",
       "name": "Wells Fargo & Company",
       "price": 75.61000061035156,
-      "score": 62.2,
+      "score": 62.4,
       "grade": "C",
       "signal": "강력 바닥 (과매도 + RSI 강세 다이버전스)",
       "weekly_pct": -5.31,
